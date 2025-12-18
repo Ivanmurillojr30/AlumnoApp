@@ -1,0 +1,49 @@
+<ion-header>
+    <ion-toolbar color="primary">
+        <ion-title>Alumno</ion-title>
+    </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+    <ion-card>
+        <ion-card-header>
+            <ion-card-title>Registro de Alumno</ion-card-title>
+        </ion-card-header>
+
+        <ion-card-content>
+
+            <ion-item>
+                <ion-label position="floating">Nombre</ion-label>
+                <ion-input [(ngModel)]="nombre"></ion-input>
+            </ion-item>
+
+            <ion-item>
+                <ion-label position="floating">Primer Parcial (0 - 10)</ion-label>
+                <ion-input type="number" [(ngModel)]="primerParcial"></ion-input>
+            </ion-item>
+
+            <ion-item>
+                <ion-label position="floating">Segundo Parcial (0 - 10)</ion-label>
+                <ion-input type="number" [(ngModel)]="segundoParcial"></ion-input>
+            </ion-item>
+
+            <ion-button expand="block" color="success" class="ion-margin-top" (click)="calcularPromedio()">
+                Calcular Promedio
+            </ion-button>
+
+            <ion-text color="danger" *ngIf="mensajeError">
+                <p class="ion-margin-top">{{ mensajeError }}</p>
+            </ion-text>
+
+            <ion-card *ngIf="promedio !== null" class="ion-margin-top">
+                <ion-card-content>
+                    <h2>Alumno: {{ nombre }}</h2>
+                    <h3>Promedio: {{ promedio }}</h3>
+                </ion-card-content>
+            </ion-card>
+
+        </ion-card-content>
+    </ion-card>
+
+</ion-content>

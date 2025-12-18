@@ -1,0 +1,41 @@
+ion-content {
+    --background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+ion-card {
+    margin-top: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+ion-card-title {
+    text-align: center;
+    font-size: 1.4rem;
+    color: #5a2d82;
+}
+
+ion-item {
+    --background: transparent;
+}
+
+ion-label {
+    color: #333;
+    font-weight: 600;
+}
+
+.resultado {
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #2ecc71;
+}
+
+.error {
+    text-align: center;
+    font-weight: bold;
+}
+
+ion-button {
+    --border-radius: 20px;
+    --box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
