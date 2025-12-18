@@ -1,0 +1,7 @@
+{
+  "name": "AlumnoApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
